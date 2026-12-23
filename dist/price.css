@@ -1,0 +1,8 @@
+/* Compact, read-only view of the public chips inside the existing coach. */
+.rcDialogue .rcPrice{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.rcPrice>div{display:flex;flex-wrap:wrap;gap:6px;margin-block:8px}
+.rcPrice>div>span{display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:5px 9px;border-radius:12px;background:#041621b8;box-shadow:inset 0 0 0 1px #91e3ed47;font-size:14px;color:#e0f0f3}
+.rcPrice>div>span.matched{color:#fff1ce;box-shadow:inset 0 0 0 1px #ffd289,0 0 10px #f1a1424f}
+.rcPrice .chip{width:17px;height:17px;vertical-align:-3px}
+.rcPrice>strong{display:block;color:var(--gold);font-size:16px;line-height:1.35;margin-block:5px}
+

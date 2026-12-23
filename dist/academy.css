@@ -1,0 +1,35 @@
+.academy9 .a9hero {
+  background:linear-gradient(145deg,#123541,#091b29);
+  border:1px solid #65e7e940;
+  padding:15px;
+  margin:4px 0 12px;
+  border-radius:17px;
+}
+.academy9 .a9cap,.academy9 .a9hint{display:block;line-height:1.42}
+.academy9 .a9cap{color:#7feaed;font-weight:600;margin-bottom:7px}
+.academy9 .a9hint{margin:8px 0}
+.academy9 .a9hero h3{font:500 24px/1.2 Georgia,serif;color:#fff4d9}
+.academy9 ol{padding-left:22px;margin:12px 0}
+.academy9 li{line-height:1.45;margin:4px 0}
+.academy9 li::marker{color:var(--gold)}
+.academy9 summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px}
+.academy9 summary small{color:#79e7ec;white-space:nowrap;margin-left:auto}
+.academy9 summary::after{content:'+';color:var(--gold)}
+.academy9 details[open] summary::after{content:'−'}
+.academy9 .row span{white-space:normal;overflow-wrap:anywhere;line-height:1.36;min-width:0}
+.academy9 progress{width:100%;margin:12px 0 3px;accent-color:#7ee6ed;height:10px}
+.academy9 label{display:block;margin:14px 0 7px}
+.academy9 textarea{width:100%;display:block;resize:vertical;min-height:72px;border:1px solid #598991;border-radius:14px;background:#041724;color:var(--cream);font:inherit;font-size:16px;line-height:1.35;padding:12px}
+.academy9 textarea::placeholder{color:#bbced6}
+.academy9 blockquote{margin:13px 0;padding-left:12px;border-left:2px solid var(--gold);line-height:1.42;overflow-wrap:anywhere}
+.academy9 button.full{white-space:normal;line-height:1.35;min-height:48px}
+.academy9 .a9ring{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;text-align:center;border-radius:36%;background:radial-gradient(ellipse,#0c4051,#081b28);border:1px solid #ffd69a66;gap:6px;padding:8px;margin:13px 0}
+.academy9 .a9ring span{padding:7px 2px;background:#061521;border:1px solid #44636e;border-radius:12px;font-size:14px;line-height:1.4}
+.academy9 .a9ring span:nth-child(1){grid-area:1/2}
+.academy9 .a9ring span:nth-child(2){grid-area:2/3}
+.academy9 .a9ring span:nth-child(3){grid-area:3/2}
+.academy9 .a9ring span:nth-child(4){grid-area:2/1}
+.academy9 .a9ring .a9dealer{border-color:var(--gold);color:var(--gold)}
+.academy9 .a9chips,.academy9 .a9chips span{display:flex;align-items:center;justify-content:center;gap:12px}
+.academy9 .a9chips{gap:28px;padding:14px 0}
+.academy9 .a9chips svg{width:32px;height:32px}

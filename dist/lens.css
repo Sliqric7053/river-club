@@ -1,0 +1,33 @@
+.ln9{font-size:1rem;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ln9 small{display:block;color:#bcd3dc;margin:7px 0}
+.ln9 .lnButtons,.ln9 .lnRanks{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.ln9 .lnButtons button,.ln9 .lnRanks button{flex:1 1 auto;min-height:44px;font-size:.92rem;font-weight:550;padding:6px 8px;border-radius:12px;background:linear-gradient(175deg,#143342,#071620);box-shadow:inset 0 0 0 1px #76d9e355}
+.ln9 .lnButtons button[aria-pressed=true],.ln9 .lnFace[aria-pressed=true]{color:#fff3db;background:linear-gradient(150deg,#513c1e,#1b1b1f);box-shadow:inset 0 0 0 1px #ffd289,0 0 8px #f1a1424f}
+.ln9 .lnTabs{gap:4px;padding:3px;border-radius:15px;background:#020b1399}
+.ln9 .lnTabs button{background:none;box-shadow:none;padding-inline:5px;font-size:.89rem}
+.ln9 .lnFelt{padding:10px 11px 6px;border-radius:16px;background:radial-gradient(ellipse at 42% 42%,#125268,#071a29 88%);box-shadow:inset 0 0 0 1px #74dede40;margin:9px 0 12px}
+.ln9 .lnLabel{display:flex;justify-content:space-between;align-items:baseline;gap:4px 8px;flex-wrap:wrap;margin:5px 0}
+.lnLabel strong{color:var(--gold);font-size:1rem}
+.lnLabel span{font-size:.92rem;color:#eff8f8;line-height:1.35}
+.ln9 .lnCards{display:flex;align-items:center;gap:4px;margin:10px auto 13px}
+.ln9 .lnFace{position:relative;display:block;flex:0 1 54px;min-width:0;border-radius:10%;box-shadow:0 3px 4px #000b}
+.ln9 .lnFace svg{display:block;width:100%;height:auto;border-radius:inherit}
+.ln9 .lnCards:not(.lnBoard) .lnFace:nth-child(2){margin-right:6px}
+.ln9 .lnGlow{transform:translateY(-2px);box-shadow:0 0 0 2px #ffc770,0 0 12px #ffa742ad}
+.ln9 .lnCards:has(.lnGlow) .lnFace:not(.lnGlow){filter:brightness(.7)}
+.ln9 .lnBoard{justify-content:center;gap:8px}
+.ln9 .lnFace[aria-pressed=true]{box-shadow:0 0 0 2px var(--mint),0 0 15px #00eaff80;transform:translateY(-3px)}
+.ln9 .lnRanks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.ln9 .lnRanks button{padding-inline:1px;font-size:1rem}
+.ln9 .lnSuits button{font-size:1.4rem}
+.ln9 .lnSuits button:nth-child(2),.ln9 .lnSuits button:nth-child(3){color:#ff999c}
+.ln9 .lnStacks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;text-align:center;padding:8px 0;font-size:.88rem;color:#b4d2dc}
+.ln9 .lnStacks strong{display:block;font-size:1.08rem;color:var(--cream);padding-block:3px}
+.ln9 .lnStacks .chip{width:16px;height:16px;vertical-align:-2px;margin-right:3px}
+.ln9 .lnTrack{display:flex;border-radius:8px;overflow:hidden;height:10px;margin-top:12px}
+.ln9 .lnTrack span{background:var(--mint)}
+.ln9 .lnTrack span:nth-child(2){background:var(--gold)}
+.ln9 .lnTrack span:last-child{background:#ff999c}
+.ln9 summary{color:var(--mint);cursor:pointer;padding:13px 0}
+.ln9 .lnReset button{color:var(--mint);box-shadow:none;background:none}
+@media(prefers-reduced-motion:no-preference){body:not(.reduce) .ln9 .lnGlow,body:not(.reduce) .ln9 .chip{animation:lessonDeal .26s ease-out backwards;--swing:0}}

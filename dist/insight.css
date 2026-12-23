@@ -1,0 +1,17 @@
+.rcInsight{line-height:1.42;overflow-wrap:anywhere}
+.rcInsight .segment{margin:0 0 16px}
+.rcInsight .rcPair,.rcInsight .rcOpponents,.rcInsight .rcTally{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap;margin:12px 0}
+.rcInsight .rcPair button,.rcInsight .rcOpponents button{min-height:44px;flex:1 1 44px}
+.rcInsight .rcPair button{flex-basis:108px}
+.rcInsight .rcOpponents button{color:var(--muted);font-size:14px;border:1px solid var(--line);border-radius:11px}
+.rcInsight .rcOpponents button[aria-pressed=true],.rcInsight .segment [aria-pressed=true]{color:var(--mint);background:linear-gradient(160deg,#04555e,#01262f)!important}
+.rcInsight .rcTally>div{flex:1 1 62px;text-align:center;padding:7px 2px;background:#04101a88;border:1px solid var(--line);border-radius:12px;font-size:14px;color:var(--muted)}
+.rcInsight .rcTally b{display:block;color:var(--mint);font-size:19px}
+.rcInsight label,.rcInsight b{color:var(--gold)}
+.rcInsight textarea{font:inherit;font-size:16px;display:block;color:var(--cream);background:#05121c;margin:8px 0;width:100%;border:1px solid #47747e;border-radius:14px;padding:12px;resize:vertical}
+.rcInsight textarea:focus{outline:2px solid var(--mint);outline-offset:1px}
+.rcInsight .rcEntry{padding:10px 0;border-top:1px solid var(--line)}
+.rcInsight .rcEntry p{margin:4px 0}
+.rcInsight .textBtn,.rcInsight [role=status]{color:var(--mint);padding:6px 0;font-size:15px;min-height:44px}
+.rcInsight summary{padding:10px 0;cursor:pointer}
+.rcInsight>small{display:block;margin:10px 0}

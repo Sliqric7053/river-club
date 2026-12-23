@@ -1,0 +1,58 @@
+[
+  {
+    "viewport": "375x812",
+    "requests": 61,
+    "unexpected": [],
+    "errors": [],
+    "result": "You folded. Maya won the 10-chip pot because everyone else folded. There was no showdown. Nobody had to show their cards.",
+    "reset_isolated": true
+  },
+  {
+    "viewport": "393x852",
+    "requests": 61,
+    "unexpected": [],
+    "errors": [],
+    "result": "You folded. Maya won the 10-chip pot because everyone else folded. There was no showdown. Nobody had to show their cards.",
+    "reset_isolated": true
+  },
+  {
+    "viewport": "430x932",
+    "requests": 61,
+    "unexpected": [],
+    "errors": [],
+    "result": "You folded. Maya won the 10-chip pot because everyone else folded. There was no showdown. Nobody had to show their cards.",
+    "reset_isolated": true
+  },
+  {
+    "viewport": "844x390",
+    "requests": 61,
+    "unexpected": [],
+    "errors": [],
+    "result": "You folded. Maya won the 10-chip pot because everyone else folded. There was no showdown. Nobody had to show their cards.",
+    "reset_isolated": true
+  },
+  {
+    "viewport": "932x430",
+    "requests": 61,
+    "unexpected": [],
+    "errors": [],
+    "result": "You folded. Maya won the 10-chip pot because everyone else folded. There was no showdown. Nobody had to show their cards.",
+    "reset_isolated": true
+  },
+  {
+    "viewport": "768x1024",
+    "requests": 61,
+    "unexpected": [],
+    "errors": [],
+    "result": "You folded. Maya won the 10-chip pot because everyone else folded. There was no showdown. Nobody had to show their cards.",
+    "reset_isolated": true
+  },
+  {
+    "viewport": "1440x900",
+    "requests": 61,
+    "unexpected": [],
+    "errors": [],
+    "result": "You folded. Maya won the 10-chip pot because everyone else folded. There was no showdown. Nobody had to show their cards.",
+    "reset_isolated": true
+  }
+]
