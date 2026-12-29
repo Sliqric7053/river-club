@@ -48,6 +48,19 @@ test('Chat markup escapes input and generated text, keeps transcript disposable 
  assert.deepEqual(ctx.ui.talk.history,[])
 })
 
+test('The answer keeps programmatic focus and a polite reading region separate from the editable question',async t=>{
+ const focus=[]
+ const field={value:'What is a suit?',focus:opts=>focus.push(['field',opts])}
+ const destination={focus:opts=>focus.push(['reply',opts])}
+ const document={hidden:false,querySelector:selector=>selector==='#rcAsk'?field:selector==='#rcReply'?destination:null}
+ const {click,html}=setup(t,{document})
+ await click('send')
+ assert.match(html(),/<div class="rcAnswer" aria-live="polite">[\s\S]*<p id="rcReply" tabindex="-1">/)
+ assert.match(html(),/<input id="rcAsk"[^>]+type="text"[^>]+aria-label="Ask the coach"/)
+ assert.doesNotMatch(html(),/<p id="rcReply"[^>]*(?:contenteditable|role="textbox")/)
+ assert.deepEqual(focus,[['reply',{preventScroll:true}]])
+})
+
 test('Closing, cancelling or changing the available cards invalidates pending responses and context',async t=>{
  const {ctx,click,draft,calls}=setup(t)
  draft('What is a straight?')
